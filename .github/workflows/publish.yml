@@ -20,7 +20,7 @@ jobs:
   # Each run checks one package: both gate calls name their files publish-gates-dist.
   gates:
     if: startsWith(github.ref, 'refs/tags/v') || inputs.package == 'uncredit'
-    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@9e87afaf228b87917fb071b4a86b1f10403fe0d5
+    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@7650b4b6aa3b7592ab60162406f0ef534bd7cd59
     permissions:
       contents: read
     with:
@@ -33,7 +33,7 @@ jobs:
 
   gates-git-deai:
     if: startsWith(github.ref, 'refs/tags/git-deai-v') || inputs.package == 'git-deai'
-    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@9e87afaf228b87917fb071b4a86b1f10403fe0d5
+    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@7650b4b6aa3b7592ab60162406f0ef534bd7cd59
     permissions:
       contents: read
     with:
